@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Triono Warih Nugroho"
+  },
+  "description": "A copy-first AI animation workflow with complete stories, scripts, scene prompts, relevant audio, and portable continuity, including a Flow AI 2D character-dialogue comedy workflow.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Proyek Baru — bantu aku menemukan ide atau mengembangkan ide/naskah yang sudah kumiliki menjadi proyek animasi.",
+          "Lanjutkan Proyek — aku akan memberikan Project Resume Package atau berkas proyek sebelumnya."
+        ],
+        "developerName": "Triono Warih Nugroho",
+        "displayName": "Teween AI Studio V3",
+        "longDescription": "From imagination to animation. A copy-first workflow with complete story structures and scripts, text-first production references, complete scene cards, relevant audio, and portable continuity. Includes minimalist 2D hand-drawn character comedy with master references and Flow AI Image-to-Video prompts. The plugin does not automatically generate video or audio or store projects in a hosted database.",
+        "shortDescription": "AI Animation Creative & Production Studio"
+      }
+    }
+  },
+  "keywords": [
+    "animation",
+    "AI video",
+    "creative direction",
+    "original storytelling",
+    "drama series",
+    "text-to-image",
+    "image-to-video",
+    "voiceover",
+    "music",
+    "continuity",
+    "2D cartoon",
+    "character comedy",
+    "Flow AI"
+  ],
+  "name": "teween-ai-studio-v45",
+  "version": "0.5.4"
+}
